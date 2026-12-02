@@ -154,11 +154,12 @@ All commands support these options:
 --doc-dir <path>             # Path to documentation folder (default: ./documentation).
 --anthropic-api-key <key>    # Anthropic API key (default: ANTHROPIC_API_KEY env var).
 --readme-api-key <key>       # README.com API key (default: README_API_KEY env var).
+--model <model>              # Claude model used for generation (default: Claude Code's default model).
 ```
 
 **Example with options**:
 ```bash
-npx ai-openapi generate --doc-dir ./docs
+npx ai-openapi generate --doc-dir ./docs --model claude-opus-5-5
 ```
 
 ## Programmatic Usage

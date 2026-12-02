@@ -24,6 +24,7 @@ export default async function generate(options: Partial<Options> = {}) {
     }
 
     const agent = new ClaudeIntegration(cfg.anthropicApiKey(), {
+        model: cfg.model(),
         allowedTools: ["Read", "Write", "Glob", "Grep", "Bash"],
         canUseTool: async (toolName, input) => {
             if (toolName === "Bash") {

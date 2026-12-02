@@ -5,4 +5,5 @@ export interface Options {
     docDir: string
     anthropicApiKey: string
     readmeApiKey: string
+    model: string
 }
