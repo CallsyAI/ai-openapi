@@ -9,7 +9,7 @@ const program = new Command()
 program
     .name('ai-openapi')
     .description('Generate OpenAPI documentation using AI.')
-    .version('2.0.4')
+    .version('2.1.0')
 
 addOptions(program.command('generate'))
     .description('Generate OpenAPI documentation using AI.')
@@ -59,6 +59,7 @@ function addOptions(command: Command): Command {
         ['--doc-dir <path>', 'Path to documentation folder.'],
         ['--anthropic-api-key <key>', 'Anthropic API key (default from ANTHROPIC_API_KEY env).'],
         ['--readme-api-key <key>', 'Readme API key (default from README_API_KEY env).'],
+        ['--model <model>', 'Claude model used for generation (default from Claude Code).'],
     ]
     options.forEach(opt => command.option(...opt as [string, string]))
     return command

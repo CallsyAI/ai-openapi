@@ -14,7 +14,6 @@ export default class ClaudeIntegration {
 
         this.options = {
             ...options,
-            model: options?.model || "claude-sonnet-4-5",
             permissionMode: options?.permissionMode || "acceptEdits",
             cwd: options?.cwd || process.cwd(),
             pathToClaudeCodeExecutable: options?.pathToClaudeCodeExecutable || findClaude(),

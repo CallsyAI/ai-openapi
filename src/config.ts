@@ -59,6 +59,13 @@ export default class Config {
     }
 
     /**
+     * Resolves Claude model. Returns undefined if not set, allowing Claude Code to use its default model.
+     */
+    public model(): string | undefined {
+        return this.options.model || undefined
+    }
+
+    /**
      * Resolves ReadMe API key
      */
     public readmeApiKey(): string {
